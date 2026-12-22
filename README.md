@@ -29,10 +29,41 @@ These are public, production-style portfolio projects and labs, not claims of li
 | Repository | What the code demonstrates | Status |
 | :--- | :--- | :--- |
 | [**Azure Enterprise Infrastructure**](https://github.com/yeshpal-devops/terraform-azure-enterprise-infra) | Reusable Terraform modules for networking, VMs, Bastion, Key Vault, AKS, ACR, Azure SQL, Storage and Log Analytics. [Dev configuration](https://github.com/yeshpal-devops/terraform-azure-enterprise-infra/tree/main/Environment/Dev) · [Modules](https://github.com/yeshpal-devops/terraform-azure-enterprise-infra/tree/main/Modules) | IaC lab; Dev code present, Prod scaffold |
-| [**DevOps Health API**](https://github.com/yeshpal-devops/devops-health-api) | Python/Flask REST health endpoints, pytest tests, Gunicorn, non-root Docker runtime, Compose hardening and health checks. [API](https://github.com/yeshpal-devops/devops-health-api/blob/main/app.py) · [Dockerfile](https://github.com/yeshpal-devops/devops-health-api/blob/main/Dockerfile) · [Tests](https://github.com/yeshpal-devops/devops-health-api/blob/main/test_app.py) | Local-first demo; cloud deployment and automated quality gates planned |
+| [**DevOps Health API**](https://github.com/yeshpal-devops/devops-health-api) | Python/Flask REST health endpoints, pytest tests, Gunicorn, non-root Docker runtime, Compose hardening and health checks. [API](https://github.com/yeshpal-devops/devops-health-api/blob/main/app.py) · [Dockerfile](https://github.com/yeshpal-devops/devops-health-api/blob/main/Dockerfile) · [Tests](https://github.com/yeshpal-devops/devops-health-api/blob/main/test_app.py) | Local-first demo; local demo; validation and cloud deployment tracked separately |
 | [**Azure Landing Zone — Monolithic App**](https://github.com/yeshpal-devops/azure-landing-zone-monolithic-app) | Dev/QA/UAT/Prod configuration scaffolds, Azure Storage backend declarations, Azure DevOps pipeline definitions and security/AKS engineering notes. [Pipelines](https://github.com/yeshpal-devops/azure-landing-zone-monolithic-app/tree/main/azure-pipelines) · [Design &amp; labs](https://github.com/yeshpal-devops/azure-landing-zone-monolithic-app/tree/main/docs) | Work in progress; module implementation and environment promotion incomplete |
 
-Additional practice: [Azure Infrastructure CI](https://github.com/yeshpal-devops/Azure-Infra-CI) and [AWS Terraform Infrastructure](https://github.com/yeshpal-devops/aws-terraform-infrastructure) — early-stage infrastructure labs.
+## Portfolio catalogue
+
+![Engineering portfolio map](assets/portfolio-architecture.svg)
+
+These 15 engineering repositories include Terraform, application delivery, cloud security, platform operations and AI reference labs. Architecture documents and automated validation are included where applicable. None implies a live customer deployment or professional credential.
+
+### Cloud & infrastructure
+
+- [terraform-azure-enterprise-infra](https://github.com/yeshpal-devops/terraform-azure-enterprise-infra) — Azure Enterprise IaC.
+- [azure-landing-zone-monolithic-app](https://github.com/yeshpal-devops/azure-landing-zone-monolithic-app) — Azure Landing Zone Delivery.
+- [enterprise-azure-secure-platform](https://github.com/yeshpal-devops/enterprise-azure-secure-platform) — Secure Azure Hub & Spoke.
+- [azure-private-storage-foundation](https://github.com/yeshpal-devops/azure-private-storage-foundation) — Private Azure Storage.
+- [aws-terraform-infrastructure](https://github.com/yeshpal-devops/aws-terraform-infrastructure) — AWS Isolated VPC Foundation.
+
+### DevOps & platform
+
+- [Azure-Infra-CI](https://github.com/yeshpal-devops/Azure-Infra-CI) — Azure Network Infrastructure CI.
+- [devops-health-api](https://github.com/yeshpal-devops/devops-health-api) — Containerized Health API.
+- [aks-gitops-platform](https://github.com/yeshpal-devops/aks-gitops-platform) — AKS GitOps Promotion.
+- [kubernetes-gitops-policy-gate](https://github.com/yeshpal-devops/kubernetes-gitops-policy-gate) — Kubernetes Policy Gate.
+
+### Security & operations
+
+- [secure-software-supply-chain](https://github.com/yeshpal-devops/secure-software-supply-chain) — Signed Release Verification.
+- [azure-cloud-security-posture](https://github.com/yeshpal-devops/azure-cloud-security-posture) — Azure Security Posture.
+- [multi-cloud-finops-automation](https://github.com/yeshpal-devops/multi-cloud-finops-automation) — Multi-Cloud FinOps.
+- [sre-observability-platform](https://github.com/yeshpal-devops/sre-observability-platform) — SRE Burn-Rate Monitor.
+
+### Forward-deployed engineering labs
+
+- [cloud-incident-triage-assistant](https://github.com/yeshpal-devops/cloud-incident-triage-assistant) — Incident Triage Assistant.
+- [enterprise-rag-knowledge-assistant](https://github.com/yeshpal-devops/enterprise-rag-knowledge-assistant) — Enterprise Knowledge Assistant.
 
 ## How I approach delivery
 
